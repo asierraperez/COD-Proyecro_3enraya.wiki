@@ -1,7 +1,7 @@
 
-** Organización:**  Marta & Álvaro:
+**Organización: ** Marta & Álvaro:
 
-** Lider:**  Álvaro( Se encargará del Javascript )
+** Lider: **Álvaro( Se encargará del Javascript )
 
 ** Colaborador:**  Marta (Se encargará del HTML & CSS )
 
